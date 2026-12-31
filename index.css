@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F8F3EA;
+  --color-beige: #E8DCC8;
+  --color-bronze: #8C6239;
+  --color-bronze-deep: #74502D;
+  --color-mocha: #3B2A20;
+  --color-charcoal: #24211E;
+
+  --font-display: "Newsreader Variable", Georgia, serif;
+  --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  body { @apply bg-ivory font-sans text-charcoal antialiased; }
+  :focus-visible { outline: 2px solid var(--color-bronze); outline-offset: 4px; }
+}
+
+html:has(dialog[open]) { overflow: hidden; }
+.on-dark :focus-visible { outline-color: #C9A678; }
